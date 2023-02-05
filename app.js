@@ -31,11 +31,11 @@ app.post("/", function(req, res) {
   }
   const jsonData = JSON.stringify(data);
 
-  const url = "https://us1.api.mailchimp.com/3.0/lists/9099e622a4"
+  const url = "<mail-chimp-url/list-id>"
 
   const options = {
     method: "POST",
-    auth: "sravya1:44c0c892b55e1dc424421921db8aea2e-us1"
+    auth: "<herokuapi-key>"
 
   }
   const request = https.request(url, options, function(response) {
@@ -63,7 +63,3 @@ app.post("/failure", function(req, res){
 app.listen(process.env.PORT || 3000, function() {
   console.log("server is running on port 3000. ");
 })
-// api key
-// 44c0c892b55e1dc424421921db8aea2e-us1
-// list id
-//9099e622a4
